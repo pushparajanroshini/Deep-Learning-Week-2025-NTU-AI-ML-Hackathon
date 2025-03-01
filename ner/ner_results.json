@@ -1,15 +1,15 @@
 [
     {
-        "entity": "B-MISC",
-        "score": 0.9997181296348572,
+        "entity": "I-MISC",
+        "score": 0.9990799427032471,
         "index": 6,
         "word": "Ukrainian",
         "start": 18,
         "end": 27
     },
     {
-        "entity": "B-LOC",
-        "score": 0.9996486902236938,
+        "entity": "I-LOC",
+        "score": 0.9996423721313477,
         "index": 16,
         "word": "K",
         "start": 80,
@@ -17,7 +17,7 @@
     },
     {
         "entity": "I-LOC",
-        "score": 0.9735340476036072,
+        "score": 0.9981768131256104,
         "index": 17,
         "word": "##yi",
         "start": 81,
@@ -25,39 +25,39 @@
     },
     {
         "entity": "I-LOC",
-        "score": 0.9268029928207397,
+        "score": 0.998282790184021,
         "index": 18,
         "word": "##v",
         "start": 83,
         "end": 84
     },
     {
-        "entity": "B-LOC",
-        "score": 0.9996724128723145,
+        "entity": "I-LOC",
+        "score": 0.9989540576934814,
         "index": 20,
         "word": "Washington",
         "start": 89,
         "end": 99
     },
     {
-        "entity": "B-LOC",
-        "score": 0.9997932314872742,
+        "entity": "I-LOC",
+        "score": 0.9998248219490051,
         "index": 26,
         "word": "Ukraine",
         "start": 129,
         "end": 136
     },
     {
-        "entity": "B-LOC",
-        "score": 0.999800980091095,
+        "entity": "I-LOC",
+        "score": 0.9998205304145813,
         "index": 82,
         "word": "Russia",
         "start": 386,
         "end": 392
     },
     {
-        "entity": "B-PER",
-        "score": 0.9995550513267517,
+        "entity": "I-PER",
+        "score": 0.9978299736976624,
         "index": 84,
         "word": "Donald",
         "start": 394,
@@ -65,15 +65,15 @@
     },
     {
         "entity": "I-PER",
-        "score": 0.9994578957557678,
+        "score": 0.9993759989738464,
         "index": 85,
         "word": "Trump",
         "start": 401,
         "end": 406
     },
     {
-        "entity": "B-PER",
-        "score": 0.9996869564056396,
+        "entity": "I-PER",
+        "score": 0.9994761347770691,
         "index": 88,
         "word": "Z",
         "start": 422,
@@ -81,15 +81,23 @@
     },
     {
         "entity": "I-PER",
-        "score": 0.6306015253067017,
+        "score": 0.9793810248374939,
         "index": 89,
         "word": "##ele",
         "start": 423,
         "end": 426
     },
     {
-        "entity": "B-LOC",
-        "score": 0.9994625449180603,
+        "entity": "I-PER",
+        "score": 0.995510458946228,
+        "index": 90,
+        "word": "##nsky",
+        "start": 426,
+        "end": 430
+    },
+    {
+        "entity": "I-LOC",
+        "score": 0.9967015385627747,
         "index": 95,
         "word": "White",
         "start": 451,
@@ -97,15 +105,15 @@
     },
     {
         "entity": "I-LOC",
-        "score": 0.9983851909637451,
+        "score": 0.996425211429596,
         "index": 96,
         "word": "House",
         "start": 457,
         "end": 462
     },
     {
-        "entity": "B-PER",
-        "score": 0.9995734095573425,
+        "entity": "I-PER",
+        "score": 0.9993805885314941,
         "index": 111,
         "word": "James",
         "start": 510,
@@ -113,7 +121,7 @@
     },
     {
         "entity": "I-PER",
-        "score": 0.9990897178649902,
+        "score": 0.9990018010139465,
         "index": 112,
         "word": "Water",
         "start": 516,
@@ -121,15 +129,15 @@
     },
     {
         "entity": "I-PER",
-        "score": 0.9738466739654541,
+        "score": 0.9985339641571045,
         "index": 113,
         "word": "##house",
         "start": 521,
         "end": 526
     },
     {
-        "entity": "B-LOC",
-        "score": 0.9996358156204224,
+        "entity": "I-LOC",
+        "score": 0.9996106028556824,
         "index": 116,
         "word": "K",
         "start": 535,
@@ -137,7 +145,7 @@
     },
     {
         "entity": "I-LOC",
-        "score": 0.9109196662902832,
+        "score": 0.9970611929893494,
         "index": 117,
         "word": "##yi",
         "start": 536,
@@ -145,15 +153,15 @@
     },
     {
         "entity": "I-LOC",
-        "score": 0.9901099801063538,
+        "score": 0.9985496401786804,
         "index": 118,
         "word": "##v",
         "start": 538,
         "end": 539
     },
     {
-        "entity": "B-PER",
-        "score": 0.9997240900993347,
+        "entity": "I-PER",
+        "score": 0.9996103644371033,
         "index": 123,
         "word": "Gary",
         "start": 554,
@@ -161,7 +169,7 @@
     },
     {
         "entity": "I-PER",
-        "score": 0.9995040893554688,
+        "score": 0.9997063279151917,
         "index": 124,
         "word": "O",
         "start": 559,
@@ -169,7 +177,7 @@
     },
     {
         "entity": "I-PER",
-        "score": 0.9979131817817688,
+        "score": 0.9805354475975037,
         "index": 125,
         "word": "'",
         "start": 560,
@@ -177,7 +185,7 @@
     },
     {
         "entity": "I-PER",
-        "score": 0.9993322491645813,
+        "score": 0.9940986633300781,
         "index": 126,
         "word": "Don",
         "start": 561,
@@ -185,7 +193,7 @@
     },
     {
         "entity": "I-PER",
-        "score": 0.9839073419570923,
+        "score": 0.8742672204971313,
         "index": 127,
         "word": "##oh",
         "start": 564,
@@ -193,31 +201,31 @@
     },
     {
         "entity": "I-PER",
-        "score": 0.8396936058998108,
+        "score": 0.998354971408844,
         "index": 128,
         "word": "##ue",
         "start": 566,
         "end": 568
     },
     {
-        "entity": "B-LOC",
-        "score": 0.9992859959602356,
+        "entity": "I-LOC",
+        "score": 0.9987666606903076,
         "index": 134,
         "word": "Washington",
         "start": 579,
         "end": 589
     },
     {
-        "entity": "B-PER",
-        "score": 0.9991724491119385,
+        "entity": "I-PER",
+        "score": 0.9989709854125977,
         "index": 136,
         "word": "Gary",
         "start": 591,
         "end": 595
     },
     {
-        "entity": "B-PER",
-        "score": 0.9995061159133911,
+        "entity": "I-PER",
+        "score": 0.9981064796447754,
         "index": 139,
         "word": "Donald",
         "start": 601,
@@ -225,103 +233,95 @@
     },
     {
         "entity": "I-PER",
-        "score": 0.9994032382965088,
+        "score": 0.9994726777076721,
         "index": 140,
         "word": "Trump",
         "start": 608,
         "end": 613
     },
     {
-        "entity": "B-PER",
-        "score": 0.999427855014801,
+        "entity": "I-PER",
+        "score": 0.9995355606079102,
         "index": 200,
         "word": "Trump",
         "start": 860,
         "end": 865
     },
     {
-        "entity": "B-LOC",
-        "score": 0.9994223117828369,
+        "entity": "I-LOC",
+        "score": 0.999416708946228,
         "index": 219,
         "word": "US",
         "start": 946,
         "end": 948
     },
     {
-        "entity": "B-PER",
-        "score": 0.9983200430870056,
+        "entity": "I-PER",
+        "score": 0.9988728165626526,
         "index": 238,
         "word": "Clive",
         "start": 1029,
         "end": 1034
     },
     {
-        "entity": "B-MISC",
-        "score": 0.9997091889381409,
+        "entity": "I-MISC",
+        "score": 0.9992536902427673,
         "index": 305,
         "word": "American",
         "start": 1286,
         "end": 1294
     },
     {
-        "entity": "B-PER",
-        "score": 0.9985402822494507,
+        "entity": "I-PER",
+        "score": 0.9929681420326233,
         "index": 325,
         "word": "B",
         "start": 1370,
         "end": 1371
     },
     {
-        "entity": "B-PER",
-        "score": 0.6666772365570068,
+        "entity": "I-PER",
+        "score": 0.978421151638031,
         "index": 326,
         "word": "##iden",
         "start": 1371,
         "end": 1375
     },
     {
-        "entity": "B-PER",
-        "score": 0.9508669376373291,
+        "entity": "I-PER",
+        "score": 0.9994887113571167,
         "index": 365,
         "word": "Trump",
         "start": 1530,
         "end": 1535
     },
     {
-        "entity": "B-LOC",
-        "score": 0.9997705817222595,
+        "entity": "I-LOC",
+        "score": 0.9997820258140564,
         "index": 380,
         "word": "Ukraine",
         "start": 1603,
         "end": 1610
     },
     {
-        "entity": "B-MISC",
-        "score": 0.9600991606712341,
+        "entity": "I-MISC",
+        "score": 0.9953403472900391,
         "index": 403,
         "word": "Americans",
         "start": 1698,
         "end": 1707
     },
     {
-        "entity": "B-PER",
-        "score": 0.9960432052612305,
+        "entity": "I-PER",
+        "score": 0.9966713786125183,
         "index": 427,
         "word": "Gary",
         "start": 1812,
         "end": 1816
     },
     {
-        "entity": "B-PER",
-        "score": 0.7952277660369873,
-        "index": 428,
-        "word": "O",
-        "start": 1817,
-        "end": 1818
-    },
-    {
-        "entity": "B-LOC",
-        "score": 0.9400818347930908,
+        "entity": "I-ORG",
+        "score": 0.4794425070285797,
         "index": 437,
         "word": "White",
         "start": 1840,
@@ -329,55 +329,55 @@
     },
     {
         "entity": "I-LOC",
-        "score": 0.9529165029525757,
+        "score": 0.5525659918785095,
         "index": 438,
         "word": "House",
         "start": 1846,
         "end": 1851
     },
     {
-        "entity": "B-PER",
-        "score": 0.9955691695213318,
+        "entity": "I-PER",
+        "score": 0.9971275925636292,
         "index": 444,
         "word": "James",
         "start": 1866,
         "end": 1871
     },
     {
-        "entity": "B-LOC",
-        "score": 0.9981347322463989,
+        "entity": "I-LOC",
+        "score": 0.9994885921478271,
         "index": 447,
         "word": "Kiev",
         "start": 1876,
         "end": 1880
     },
     {
-        "entity": "B-PER",
-        "score": 0.9937746524810791,
+        "entity": "I-PER",
+        "score": 0.9971539974212646,
         "index": 450,
         "word": "Gary",
         "start": 1885,
         "end": 1889
     },
     {
-        "entity": "B-LOC",
-        "score": 0.9975053668022156,
+        "entity": "I-LOC",
+        "score": 0.9984169006347656,
         "index": 463,
         "word": "Kiev",
         "start": 1939,
         "end": 1943
     },
     {
-        "entity": "B-PER",
-        "score": 0.9974421262741089,
+        "entity": "I-PER",
+        "score": 0.9947720170021057,
         "index": 490,
         "word": "Clive",
         "start": 2056,
         "end": 2061
     },
     {
-        "entity": "B-PER",
-        "score": 0.9958009123802185,
+        "entity": "I-PER",
+        "score": 0.9974032044410706,
         "index": 502,
         "word": "Gary",
         "start": 2089,
